@@ -1,0 +1,9 @@
+# LIST NAMA NAMA POKEMON
+
+**NAMA: SYAFIQ NUHAA NM.**
+
+## TECH STACK
+
+- BUN (Jarred Sumner)
+- JAVASCRIPT (Brendan Eich)
+- POKEMON API
