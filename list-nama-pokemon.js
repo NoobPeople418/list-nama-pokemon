@@ -7,3 +7,5 @@ const dua = async () => {
       coba.results.map((data) => console.log(data.name))
     })
 }
+
+dua()
